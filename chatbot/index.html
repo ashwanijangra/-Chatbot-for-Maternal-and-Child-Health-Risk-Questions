@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anaya - Maternal & Child Health Chatbot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h1>🤖 Meet Anaya - Your Maternal Health Companion</h1>
+      <button id="toggle-dark">🌙 Toggle Dark Mode</button>
+    </header>
+
+    <div id="chatbox">
+      <div id="messages"></div>
+
+      <div id="user-details-form" style="display: none;">
+        <h3>Enter Pregnancy Details</h3>
+        <input type="number" id="age" placeholder="Age in years" />
+        <input type="number" id="weight" placeholder="Weight in kg" />
+        <input type="number" id="pregnancyWeek" placeholder="Pregnancy week" />
+        <input type="number" id="pregnancyCount" placeholder="Pregnancy count" />
+        <button onclick="saveDetails()">Save Details</button>
+      </div>
+
+      <div class="input-area">
+        <input type="text" id="user-input" placeholder="Ask Anaya..." onfocus="showForm()" onkeypress="handleKeyPress(event)" />
+        <button onclick="sendMessage()" class="floating-button">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
